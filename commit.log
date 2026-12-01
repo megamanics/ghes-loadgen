@@ -1,0 +1,55 @@
+# gsync commit.log — archived from megamanics/ghes-loadgen (main)
+# Upstream commit: 77ac73fdf91522004f82aa8f336093243b8f2cb7
+# Commits recorded: 6
+
+commit 77ac73fdf91522004f82aa8f336093243b8f2cb7
+Author: megamanics <megamanics@users.noreply.github.com> (@megamanics)
+Date:   2026-12-01T15:00:23Z
+
+    Simplify README headings, move Quick start to top with tested sample prompts
+
+commit fc845d3bcf0d27a68c427aa6a25397dbc38b17ed
+Author: megamanics <megamanics@users.noreply.github.com> (@megamanics)
+Date:   2026-11-30T16:06:06Z
+
+    Update repository and GHCR image references to megamanics/ghes-loadgen
+
+    Point all showcase repository links, plugin install commands, and GHCR container references (ghcr.io/megamanics/ghes-loadgen) to megamanics following the transfer, and simplify the access runbook for personal-account direct per-user package Read grants.
+
+commit 627c7d996fac2973d2224bc970af1b82e3bf5682
+Author: megamanics <megamanics@users.noreply.github.com> (@megamanics)
+Date:   2026-11-27T04:33:12Z
+
+    Add ghes-loadgen-smoke skill and plugin manifests
+
+    Bundle a reusable from-scratch 44-vector non-production GHES smoke test
+    skill under skills/ghes-loadgen-smoke/ with batched preflight checks,
+    troubleshooting pitfalls, exit codes, and closeout verification.
+
+    Add .claude-plugin/plugin.json and .claude-plugin/marketplace.json so
+    the repository installs directly in GitHub Copilot CLI and Claude Code,
+    and document Docker bridge: none networking in docs/access-lifecycle.md.
+
+commit 3a5e8958acf7dc2eefbd79a2723d24c2c513c43b
+Author: megamanics <10250297+megamanics@users.noreply.github.com> (@megamanics)
+Date:   2026-11-24T03:29:25Z
+
+    flattened repository: builtwithai/ghes-loadgen (main)
+
+commit 337bbfeb67591ceebece9733485a8a2af5b95227
+Author: SKi <megamanics@users.noreply.github.com> (@megamanics)
+Date:   2026-11-24T03:27:39Z
+
+    Clarify non-production warning in README
+
+commit 4369800c6cbc8848398cca8c0856d9eb3933a33f
+Author: megamanics <megamanics@users.noreply.github.com> (@megamanics)
+Date:   2026-11-24T00:37:09Z
+
+    Initial public showcase for ghes-loadgen
+
+    Because five curl /status calls is not a load test.
+
+    Adds the public front door, workload family overview, gated GHCR pull and
+    revocation runbook, private intake template, and architecture diagrams for
+    the non-production GitHub Enterprise Server load generator container.
